@@ -149,8 +149,8 @@ span.venue {
 }
 
 .timeline-logo img {
-  max-width: 78px;
-  max-height: 86px;
+  max-width: 112px;
+  max-height: 112px;
   object-fit: contain;
 }
 
@@ -177,13 +177,13 @@ span.venue {
   }
 
   .timeline-logo {
-    width: 78px;
-    min-width: 78px;
+    width: 96px;
+    min-width: 96px;
   }
 
   .timeline-logo img {
-    max-width: 64px;
-    max-height: 72px;
+    max-width: 90px;
+    max-height: 90px;
   }
 }
 

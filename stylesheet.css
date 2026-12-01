@@ -81,24 +81,24 @@ tr,
 p,
 a {
   font-family: 'Lato', Verdana, Helvetica, sans-serif;
-  font-size: 16px;
+  font-size: 18px;
 }
 
 strong {
   font-family: 'Lato', Verdana, Helvetica, sans-serif;
-  font-size: 16px;
+  font-size: 18px;
 }
 
 h2 {
   margin: 0;
   font-weight: normal;
   font-family: 'Lato', Verdana, Helvetica, sans-serif;
-  font-size: 24px;
+  font-size: 26px;
 }
 
 .papertitle {
   font-family: 'Lato', Verdana, Helvetica, sans-serif;
-  font-size: 16px;
+  font-size: 18px;
   font-weight: 700;
 }
 
@@ -106,7 +106,7 @@ h2 {
   padding-top: 20px;
   margin: 0;
   font-family: 'Lato', Verdana, Helvetica, sans-serif;
-  font-size: 34px;
+  font-size: 36px;
 }
 
 .contact-email {
@@ -217,4 +217,17 @@ span.highlight {
     padding: 20px;
     display: inline-block;
     border-radius: 10px;
+}
+
+body { line-height: 1.45; }
+.paper-overview { display: block; width: 240px; height: auto; }
+.metrics-note { font-size: 15px; color: #666; }
+.internship-logos { display: flex; align-items: center; gap: 12px; width: 240px; min-width: 240px; }
+.internship-logos img:first-child { width: 150px; max-width: 150px; height: auto; }
+.internship-logos img:last-child { width: 78px; max-width: 78px; height: auto; background: #2763a0; padding: 6px; box-sizing: border-box; border-radius: 6px; }
+@media (max-width: 600px) {
+  td:has(> a > .paper-overview) { display: block; width: auto !important; padding-bottom: 0 !important; }
+  td:has(> a > .paper-overview) + td { display: block; padding: 16px !important; }
+  .paper-overview { width: 240px; max-width: 100%; }
+  .timeline-entry:has(.internship-logos) { flex-wrap: wrap; }
 }

@@ -232,3 +232,7 @@ body { line-height: 1.45; }
   .timeline-entry:has(.internship-logos) { flex-wrap: wrap; }
 }
 
+#honor-viewer { max-width: 94vw; max-height: 92vh; padding: 16px; border: 0; border-radius: 8px; }
+#honor-viewer::backdrop { background: rgb(0 0 0 / 65%); }
+#honor-viewer img { display: block; max-width: 88vw; max-height: 80vh; width: auto; height: auto; object-fit: contain; }
+#honor-viewer button { display: block; margin: 0 0 12px auto; padding: 6px 12px; font-size: 18px; cursor: pointer; }
